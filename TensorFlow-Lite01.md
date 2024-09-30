@@ -45,8 +45,17 @@ Anaconda prompt창에서 새로운 가상환경 설치
 
 > conda activate tfl -> tfl 가상환경 활성화 시킴 (conda env list로 확인하면 *표시)
 
-> pip install tensorflow-cpu -> tensorflow 설치
+> pip install tensorflow-cpu -> tensorflow cpu버전 설치
 ```
+
+
+
+
+
+
+
+
+
 
 
 
