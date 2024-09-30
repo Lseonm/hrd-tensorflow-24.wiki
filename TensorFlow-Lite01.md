@@ -48,7 +48,13 @@ Anaconda prompt창에서 새로운 가상환경 설치
 > pip install tensorflow-cpu -> tensorflow cpu버전 설치
 ```
 
+* 설치 확인
+```
+>> python -> 파이썬 접속 후
 
+>> import tensorflow as tf
+>> print(tf.__version__)
+```
 
 
 
