@@ -32,8 +32,15 @@
 
 https://www.anaconda.com/download/success
 
+* VSCode 설치
+> VSCode 안에서 python 및 jupyter 설치
 
+* 텐서플로 설치
+```
+Anaconda prompt창에서 새로운 가상환경 설치
 
+> conda create -n 가상환경명 python=3.8
+```
 
 
 
