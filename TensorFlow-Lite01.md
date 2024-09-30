@@ -39,7 +39,8 @@ https://www.anaconda.com/download/success
 ```
 Anaconda prompt창에서 새로운 가상환경 설치
 
-> conda create -n 가상환경명 python=3.8
+가상환경명 : tfl , python 버전 = 3.8
+> conda create -n tfl python=3.8
 ```
 
 
