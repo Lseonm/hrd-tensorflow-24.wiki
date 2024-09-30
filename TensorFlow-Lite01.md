@@ -36,11 +36,16 @@ https://www.anaconda.com/download/success
 > VSCode 안에서 python 및 jupyter 설치
 
 * 텐서플로 설치
+> CPU only 버전 (GPU가 없음)
 ```
 Anaconda prompt창에서 새로운 가상환경 설치
 
 가상환경명 : tfl , python 버전 = 3.8
 > conda create -n tfl python=3.8
+
+> conda activate tfl -> tfl 가상환경 활성화 시킴 (conda env list로 확인하면 *표시)
+
+> pip install tensorflow-cpu -> tensorflow 설치
 ```
 
 
