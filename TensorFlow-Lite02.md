@@ -90,4 +90,4 @@ tflite_convert --keras_model_file = ./mlp_model.h5 --output_file = ./mlp_model_h
 
 ***
 ### TIP
-* darknet -> 영상 매체 훈련된 모델
+* darknet -> 영상 매체 훈련된 모델 사이트
