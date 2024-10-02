@@ -54,13 +54,30 @@ h5_model = tf.keras.models.load_model("./파일명.h5")
 
 
 * CLI 환경에서의 모델 변환
-* SavedModel
+> SavedModel
 ```
+(tflite_convert 명령어 사용)
+
 tflite_convert --saved_model_dir = SavedModel 폴더 경로 --output_file = 생성할 tflite 파일 경로
+
+
+ex) mlp_model 폴더 경로에서 커맨드 창
+tflite_convert --saved_model_dir = ./mlp_model --output_file = ./mlp_model_SM_cmd.tflite
+
+
+*아나콘다 텐서플로*
+> conda activate 가상환경명 (가상환경 활성화 시킨 상태로)
 ```
 
+> HDF5
+```
+tflite_convert --keras_model_file=h5 파일 경로 --output_file = 생성할 tflite 파일 경로
 
+ex) mlp_model.h5 파일이 있는 위치에서 커맨드 창
+tflite_convert --keras_model_file = ./mlp_model.h5 --output_file = ./mlp_model_h5_cmd.tflite
+```
 
+* 텐서플로 사이트에서는 커맨드 창을 이용한 변환보다는 파이썬 코드에서의 변환을 권장함.
 
 
 
