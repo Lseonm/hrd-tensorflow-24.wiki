@@ -27,6 +27,41 @@ compile 시 loss= 옵션을 'binary_crossentropy'로 설정해야 함.
 MNIST 숫자 구분은 'categorical_crossentropy'
 ```
 
+* keras 모델 저장 방법 (SavedModel, HDF5)
+```
+mlp_model 저장
+
+> SavedModel (tensorflow v2는 이 방법 권장)
+
+tf.saved_model.save(mlp_model, "./지정 경로/")
+또는
+mlp_model.save("./지정 경로/")
+
+
+> HDF5 포맷으로 저장
+
+mlp_model.save("./파일명.h5")
+```
+
+* keras 모델 불러오기
+```
+> SavedModel 불러오기
+saved_model = tf.keras.models.load_model("./저장된 폴더 경로/")
+
+> HDF5 모델 불러오기
+h5_model = tf.keras.models.load_model("./파일명.h5")
+```
+
+
+
+
+
+
+
+
+
+
+
 
 
 
