@@ -18,7 +18,14 @@
 
 
 
+### 2. 모델 학습
+* ex) 개와 고양이 분류
+```
+compile 시 loss= 옵션을 'binary_crossentropy'로 설정해야 함.
 
+
+MNIST 숫자 구분은 'categorical_crossentropy'
+```
 
 
 
