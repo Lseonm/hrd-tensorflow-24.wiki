@@ -53,7 +53,11 @@ h5_model = tf.keras.models.load_model("./파일명.h5")
 ```
 
 
-
+* CLI 환경에서의 모델 변환
+* SavedModel
+```
+tflite_convert --saved_model_dir = SavedModel 폴더 경로 --output_file = 생성할 tflite 파일 경로
+```
 
 
 
