@@ -34,7 +34,7 @@
 ```
 
 * 웬만하면 CNN 사용하면 정확함 (유명)
-> keras.Sequential()
+> tf.keras.Sequential()
 
 * fit 반복 수
 > 최소 100번 이상 학습 시켜야 함.
